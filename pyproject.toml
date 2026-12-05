@@ -1,22 +1,22 @@
 [build-system]
-requires = ["setuptools>=65", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "chronolog-observability"
 version = "0.1.0"
-description = "Drop-in observability dashboard and trace-capture for ChronoLog deployments."
+description = "Observability for multi-agent LLM fleets across a cluster, built on ChronoLog."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Anna Monsó" }]
-keywords = ["observability", "llm", "multi-agent", "distributed-tracing", "chronolog", "hpc"]
+keywords = ["observability", "llm", "multi-agent", "distributed-tracing", "chronolog", "hpc", "mcp", "claude-agent-sdk"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Framework :: Flask",
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3 :: Only",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
@@ -33,6 +33,14 @@ dependencies = [
 # from the ChronoLog C++ source tree and placed on PYTHONPATH by the deployment.
 # We therefore do not list it as a hard dependency; instead the backend probes
 # for it at runtime and fails with a clear message if it is missing.
+[project.urls]
+Homepage = "https://github.com/annamonso/context-visualizer"
+Documentation = "https://github.com/annamonso/context-visualizer/tree/main/docs"
+Source = "https://github.com/annamonso/context-visualizer"
+Issues = "https://github.com/annamonso/context-visualizer/issues"
+Changelog = "https://github.com/annamonso/context-visualizer/blob/main/CHANGELOG.md"
+Demo = "https://youtu.be/H_CoekzZsks"
+
 [project.optional-dependencies]
 dev = ["pytest", "pytest-cov", "ruff"]
 
