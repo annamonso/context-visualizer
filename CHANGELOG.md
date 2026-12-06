@@ -6,9 +6,9 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
-## [0.1.0] — 2026-08-06
+## [0.1.0] — 2026-12-05
 
-First public release.
+First public release, and the first one published to PyPI.
 
 ### Added
 
@@ -31,6 +31,10 @@ First public release.
 - **Adapter seam** — data sources are discovered through the
   `chronolog_observability.adapters` entry-point group; blueprints declare the
   capability they need and the app factory mounts only what is servable.
+- **Paper light theme** with self-hosted fonts, alongside the dark theme.
+- **Release pipeline** — pushing a `v*` tag builds the SPA into the wheel,
+  smoke-tests the installed package offline and publishes to PyPI through
+  Trusted Publishing (no stored API token).
 - **Evaluation harness** — the E1–E6 measurement scripts used for the thesis
   evaluation, plus a runbook and the reported results.
 

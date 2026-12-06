@@ -1,7 +1,7 @@
 # ChronoLog Observability
 
 [![CI](https://github.com/annamonso/context-visualizer/actions/workflows/ci.yml/badge.svg)](https://github.com/annamonso/context-visualizer/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/annamonso/context-visualizer/blob/main/LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 
 **Observability for multi-agent LLM systems running across a cluster.** Existing
@@ -14,7 +14,7 @@ It stores nothing of its own: every view is reconstructed from
 [ChronoLog](https://github.com/grc-iit/ChronoLog) stories, using the shared log
 as a native causal substrate.
 
-![The Scenarios tab: a live inter-agent call graph laid out over the physical nodes running each agent](docs/assets/screenshot-scenarios.png)
+![The Scenarios tab: a live inter-agent call graph laid out over the physical nodes running each agent](https://raw.githubusercontent.com/annamonso/context-visualizer/main/docs/assets/screenshot-scenarios.png)
 
 ### 🎬 [Watch the demo](https://youtu.be/H_CoekzZsks)
 
@@ -42,7 +42,7 @@ CHRONOLOG_OFFLINE=1 chronolog-observe        # http://localhost:5000
 Two more seeders worth running: `demo_fleet_scale.py` (100 nodes summarised in
 milliseconds) and `demo_tracing.py` (find the bottleneck hop in a 6-host mesh).
 
-For a real deployment, see **[docs/deployment.md](./docs/deployment.md)**.
+For a real deployment, see **[docs/deployment.md](https://github.com/annamonso/context-visualizer/blob/main/docs/deployment.md)**.
 
 ## What you get
 
@@ -114,16 +114,16 @@ package, so a wheel ships with the UI.
 
 | Document | What is in it |
 |---|---|
-| [docs/deployment.md](./docs/deployment.md) | Offline and live setup, capture wiring, operational notes, troubleshooting |
-| [docs/features.md](./docs/features.md) | Complete feature reference — every tab, every script |
-| [docs/data-schemas.md](./docs/data-schemas.md) | The ChronoLog story schemas every view is reconstructed from |
-| [docs/evaluation.md](./docs/evaluation.md) | Evaluation methodology and measured results |
-| [CONTRIBUTING.md](./CONTRIBUTING.md) | Development setup, checks, architecture constraints |
-| [CLAUDE.md](./CLAUDE.md) | Repo guide for AI coding agents |
+| [docs/deployment.md](https://github.com/annamonso/context-visualizer/blob/main/docs/deployment.md) | Offline and live setup, capture wiring, operational notes, troubleshooting |
+| [docs/features.md](https://github.com/annamonso/context-visualizer/blob/main/docs/features.md) | Complete feature reference — every tab, every script |
+| [docs/data-schemas.md](https://github.com/annamonso/context-visualizer/blob/main/docs/data-schemas.md) | The ChronoLog story schemas every view is reconstructed from |
+| [docs/evaluation.md](https://github.com/annamonso/context-visualizer/blob/main/docs/evaluation.md) | Evaluation methodology and measured results |
+| [CONTRIBUTING.md](https://github.com/annamonso/context-visualizer/blob/main/CONTRIBUTING.md) | Development setup, checks, architecture constraints |
+| [CLAUDE.md](https://github.com/annamonso/context-visualizer/blob/main/CLAUDE.md) | Repo guide for AI coding agents |
 
-Interactive explainers: [architecture](./docs/assets/architecture-diagram.html) ·
-[ChronoLog workarounds](./docs/assets/chronolog-workarounds.html) ·
-[data flow](./docs/assets/demo-dataflow.html)
+Interactive explainers: [architecture](https://github.com/annamonso/context-visualizer/blob/main/docs/assets/architecture-diagram.html) ·
+[ChronoLog workarounds](https://github.com/annamonso/context-visualizer/blob/main/docs/assets/chronolog-workarounds.html) ·
+[data flow](https://github.com/annamonso/context-visualizer/blob/main/docs/assets/demo-dataflow.html)
 
 ## Status
 
@@ -134,7 +134,7 @@ Real-time observation of inter-agent comms, node-to-node traffic and agent
 working memory was verified with both synthetic and real Claude agents.
 
 The full thesis — design rationale, related work and the complete evaluation —
-is in [`thesis/main.pdf`](./thesis/main.pdf).
+is in [`thesis/main.pdf`](https://github.com/annamonso/context-visualizer/blob/main/thesis/main.pdf).
 
 ## Citing
 
@@ -152,4 +152,4 @@ is in [`thesis/main.pdf`](./thesis/main.pdf).
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+MIT — see [LICENSE](https://github.com/annamonso/context-visualizer/blob/main/LICENSE).
